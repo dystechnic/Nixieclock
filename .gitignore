@@ -1,0 +1,28 @@
+# Build output
+build/
+dist/
+out/
+.pio/
+*.bin
+*.elf
+*.hex
+
+# Dependencies / caches
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Keep VSCode settings, ignore local state
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
