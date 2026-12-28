@@ -1,11 +1,11 @@
-#include "web_ui.h"
+#include "webui.h"
 #include <WebServer.h>
 #include <ArduinoJson.h>
 #include "face.h"
-#include "mqtt_ha.h"
+#include "mqtt.h"
 #include "net_setup.h"
 #include "state.h"
-#include "time_sync.h"
+#include "timesync.h"
 #include "webpage.h"
 
 namespace {

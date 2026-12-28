@@ -1,8 +1,8 @@
 #include "face.h"
 #include "display.h"
-#include "mqtt_ha.h"
+#include "mqtt.h"
 #include "state.h"
-#include "time_sync.h"
+#include "timesync.h"
 
 namespace {
 bool night = false, deepRun = false;

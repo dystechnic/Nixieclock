@@ -1,4 +1,4 @@
-#include "time_sync.h"
+#include "timesync.h"
 #include <RTClib.h>
 #include <esp_sntp.h>
 #include <sys/time.h>
