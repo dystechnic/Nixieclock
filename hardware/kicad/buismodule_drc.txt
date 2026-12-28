@@ -1,0 +1,40 @@
+** Drc report for buismodule.kicad_pcb **
+** Created on 2026-12-28 12:08:59 **
+
+** Found 9 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(8.4400 mm, 12.9550 mm): Line on F.Silkscreen
+    @(11.0000 mm, 14.5000 mm): Value 'IN-14' of V1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(11.0000 mm, 14.5000 mm): Circle on F.Silkscreen
+    @(11.0000 mm, 14.5000 mm): Value 'IN-14' of V1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(11.0000 mm, 14.5000 mm): Reference 'V1'
+    @(11.0000 mm, 14.5000 mm): Value 'IN-14' of V1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(11.0000 mm, 14.5000 mm): Reference 'V1'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(11.0000 mm, 14.5000 mm): Value 'IN-14' of V1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(9.7300 mm, 14.5000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(11.0000 mm, 14.5000 mm): Footprint V1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(3.3800 mm, 1.8000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(4.6500 mm, 27.2000 mm): Footprint J2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

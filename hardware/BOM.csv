@@ -1,0 +1,41 @@
+Print;Aantal;Waarde;Referenties;Omschrijving
+hoofdprint;8;socket 1x7;X1A X1B X2A X2B X3A X3B X4A X4B;Gedraaide female pinstrip 1x7
+hoofdprint;4;15k 0.5W;R1 R2 R3 R4;Anodeweerstand, metaalfilm
+hoofdprint;4;100R;R5 R6 R7 R8;Weerstand LED
+hoofdprint;4;10k;RN1 RN2 RN3 RN4;Weerstandsnetwerk 4x10k SIP5 (gemeenschappelijk)
+hoofdprint;4;K155ID1;U1 U2 U3 U4;Nixiedriver K155ID1 (of SN74141) + DIP16-voet
+hoofdprint;4;100nF;C1 C2 C3 C4;Keramische condensator
+hoofdprint;2;INS-1 / NE-2;NE1 NE2;Neonlampje (dubbele punt)
+hoofdprint;2;270k 0.5W;R9 R10;Weerstand neon
+hoofdprint;1;MPSA42;Q1;NPN 300 V (controleer E-B-C)
+hoofdprint;1;10k;R11;Basisweerstand
+hoofdprint;1;100k;R12;Pulldown
+hoofdprint;1;1M 0.5W;R13;Ontlaadweerstand HV
+hoofdprint;1;Lintkabel 24p;J1;Boxheader 2x12 (onderzijde)
+hoofdprint;1;HV IN;J2;JST XH 2-polig (onderzijde)
+stuurprint;1;ESP32 rechts;J2;Female header 1x19
+stuurprint;1;ESP32 links;J1;Female header 1x19
+stuurprint;2;74HCT595;U1 U2;Schuifregister 74HCT595 (HCT!) + voet
+stuurprint;2;100nF;C1 C2;Keramische condensator
+stuurprint;1;ULN2003A;U3;LED-driver ULN2003A + voet
+stuurprint;1;10k;R1;Pull-up OE (buizen uit bij opstarten)
+stuurprint;1;12V DC;J3;DC-jack 5,5/2,1 mm
+stuurprint;1;PTC 1.1A;F1;Polyfuse 1,1 A, min. 16 V
+stuurprint;1;1N5822;D1;Ompoolbeveiliging
+stuurprint;1;47uF 25V;C3;Elco
+stuurprint;1;R-78E5.0-1.0;U4;Schakelregelaar 5 V 1 A (SIP3)
+stuurprint;1;100uF 16V;C4;Elco
+stuurprint;1;RTC: 3V3 GND SDA SCL;J4;Header naar DS3231-module
+stuurprint;1;HVmod: 12V GND GND HV;J5;Header naar NCH8200HV
+stuurprint;1;HV UIT;J6;JST XH 2-polig
+stuurprint;1;Lintkabel 24p;J7;Boxheader 2x12 + lintkabel
+buismodules;4;IN-14;;Nixiebuis
+buismodules;4;Blauw 5mm;;LED, diffuus
+buismodules;8;pinstrip 1x7;;Gedraaide male pinstrip, onderzijde module
+buismodules;4;buismodule-print;;22 x 29 mm
+los;1;ESP32-DevKitC V4;;WROOM-32E, 38 pins, 25,4 mm rijafstand
+los;1;NCH8200HV;;HV-module 170 V
+los;1;DS3231;;RTC-module (klein model)
+los;1;12V 1A;;Voedingsadapter
+los;1;Lintkabel 24-aderig;;2x IDC 2x12, ca. 15 cm
+los;4;M3 x 35 mm;;Afstandsbussen tussen de printen, plus bouten
